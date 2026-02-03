@@ -14,17 +14,21 @@ Profil tematyczny: Mimo silnej marki animacji, najliczniejszą grupą gatunkową
 
 ![Profil tematyczny](./images/top-10-genres.png)
 
+Czas trwania filmów: Wraz z biegiem lat tworzone filmy są coraz dłuższe, a obecnie średnia długość filmu na Disney+ to 72 min.
+
+![Czas trwania filmów](./images/movie-duration-in-time.png)
+
 Kategorie wiekowe: Chociaż Disney+ może być kojarzony jako platforma dla dzieci, to jednak w ich bibliotece największą część produkcji (ok. 40 %) stanowią dzieła z kategorią wiekową G.
 
 ### 🛠️ Użyte Narzędzia i Techniki
 
-Python: Główne narzędzie analizy.
+**Python:** Główne narzędzie analizy.
 
-Pandas: Zaawansowane czyszczenie danych.
+**Pandas:** Zaawansowane czyszczenie danych.
 
-Seaborn & Matplotlib: Profesjonalne wizualizacje.
+**Seaborn & Matplotlib:** Profesjonalne wizualizacje.
 
-Feature Engineering: Stworzenie nowych cech na podstawie dat i czasu trwania.
+**Feature Engineering:** Stworzenie nowych cech na podstawie dat i czasu trwania.
 
 ### 📂 Struktura Repozytorium
 
@@ -34,6 +38,6 @@ Feature Engineering: Stworzenie nowych cech na podstawie dat i czasu trwania.
 
 ### 🚀 Jak uruchomić projekt?
 
-1. Sklonuj repozytorium: git clone [link]
+1. Sklonuj repozytorium: git clone [\[link\]](https://github.com/Mr-TwisT/EDA-Disney)
 2. Zainstaluj wymagane biblioteki.
 3. Otwórz plik .ipynb w Jupyter Notebook lub Google Colab.
