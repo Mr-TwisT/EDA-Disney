@@ -22,13 +22,13 @@ Kategorie wiekowe: Chociaż Disney+ może być kojarzony jako platforma dla dzie
 
 ### 🛠️ Użyte Narzędzia i Techniki
 
-**Python:** Główne narzędzie analizy.
+- **Python:** Główne narzędzie analizy.
 
-**Pandas:** Zaawansowane czyszczenie danych.
+- **Pandas:** Zaawansowane czyszczenie danych.
 
-**Seaborn & Matplotlib:** Profesjonalne wizualizacje.
+- **Seaborn & Matplotlib:** Profesjonalne wizualizacje.
 
-**Feature Engineering:** Stworzenie nowych cech na podstawie dat i czasu trwania.
+- **Feature Engineering:** Stworzenie nowych cech na podstawie dat i czasu trwania.
 
 ### 📂 Struktura Repozytorium
 
@@ -38,6 +38,6 @@ Kategorie wiekowe: Chociaż Disney+ może być kojarzony jako platforma dla dzie
 
 ### 🚀 Jak uruchomić projekt?
 
-1. Sklonuj repozytorium: git clone [\[link\]](https://github.com/Mr-TwisT/EDA-Disney)
+1. Sklonuj repozytorium: git clone https://github.com/Mr-TwisT/EDA-Disney
 2. Zainstaluj wymagane biblioteki.
 3. Otwórz plik .ipynb w Jupyter Notebook lub Google Colab.
