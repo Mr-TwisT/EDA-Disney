@@ -38,6 +38,6 @@ Kategorie wiekowe: Chociaż Disney+ może być kojarzony jako platforma dla dzie
 
 ### 🚀 Jak uruchomić projekt?
 
-1. Sklonuj repozytorium: git clone https://github.com/Mr-TwisT/EDA-Disney
+1. Sklonuj repozytorium: git clone https://github.com/Mr-TwisT/EDA-Disney.git
 2. Zainstaluj wymagane biblioteki.
 3. Otwórz plik .ipynb w Jupyter Notebook lub Google Colab.
